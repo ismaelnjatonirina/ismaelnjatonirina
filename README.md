@@ -15,5 +15,10 @@ I build full stack application: Desktop, Mobile, Web with clean architecture. I'
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=ismaelnjatonirina&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./../output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./../output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="./../output/github-contribution-grid-snake.svg">
+</picture>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
